@@ -12,13 +12,13 @@
     "kv:update": "curl \"http://localhost:8787/__scheduled?cron=0+*+*+*+*\""
   },
   "dependencies": {
-    "@astrojs/cloudflare": "14.4.7",
-    "astro": "7.4.11",
+    "@astrojs/cloudflare": "14.4.10",
+    "astro": "7.4.14",
     "fast-xml-parser": "5.12.1"
   },
   "devDependencies": {
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "prettier-plugin-astro": "1.1.2",
-    "wrangler": "4.162.0"
+    "wrangler": "4.171.0"
   }
 }
