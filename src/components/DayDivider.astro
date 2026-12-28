@@ -5,14 +5,12 @@ interface Props {
 const { day } = Astro.props
 ---
 
-{
-  day !== 'Today' && (
-    <div>
-      <hr />
-      <h2>{day}</h2>
-    </div>
-  )
-}
+{day !== 'Today' && (
+  <div>
+    <hr />
+    <h2>{day}</h2>
+  </div>
+)}
 
 <style>
   div {

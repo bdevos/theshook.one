@@ -8,7 +8,7 @@
     "astro:preview": "astro preview",
     "astro": "astro",
     "format": "prettier --write .",
-    "dev": "npm run generate-types && npm run astro:build && cf dev --test-scheduled",
+    "dev": "cf dev",
     "kv:update": "curl \"http://localhost:4321/__scheduled?cron=0+*+*+*+*\"",
     "generate-types": "cf workers types",
     "deploy": "cf deploy",
@@ -20,7 +20,7 @@
     "fast-xml-parser": "5.12.1"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "2.0.0",
+    "@cloudflare/vite-plugin": "2.2.3",
     "cf": "1.4.0",
     "prettier": "3.10.3",
     "prettier-plugin-astro": "1.1.2"
