@@ -8,17 +8,21 @@
     "astro:preview": "astro preview",
     "astro": "astro",
     "format": "prettier --write .",
-    "dev": "wrangler types && npm run astro:build && wrangler dev --test-scheduled",
-    "kv:update": "curl \"http://localhost:8787/__scheduled?cron=0+*+*+*+*\""
+    "dev": "cf dev",
+    "kv:update": "curl \"http://localhost:4321/__scheduled?cron=0+*+*+*+*\"",
+    "generate-types": "cf workers types",
+    "deploy": "cf deploy",
+    "build": "cf build"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "14.4.10",
-    "astro": "7.4.14",
+    "@astrojs/cloudflare": "15.0.0",
+    "astro": "7.5.2",
     "fast-xml-parser": "5.12.1"
   },
   "devDependencies": {
-    "prettier": "3.10.2",
-    "prettier-plugin-astro": "1.1.2",
-    "wrangler": "4.171.0"
+    "@cloudflare/vite-plugin": "2.2.3",
+    "cf": "1.4.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2"
   }
 }

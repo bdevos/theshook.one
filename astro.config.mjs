@@ -11,4 +11,5 @@ export default defineConfig({
   site: 'https://theshook.one',
   output: 'server',
   image: { service: { entrypoint: 'astro/assets/services/passthrough' } },
+  session: false,
 })

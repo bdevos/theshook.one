@@ -51,18 +51,16 @@ const itemsByDay = groupByDayLabel(items, timeZone)
 ---
 
 <main>
-  {
-    itemsByDay.map(({ label, items }) => (
-      <section>
-        <DayDivider day={label} />
-        <ul>
-          {items.map((item) => (
-            <Item item={item} timeFormatter={timeFormatter} />
-          ))}
-        </ul>
-      </section>
-    ))
-  }
+  {itemsByDay.map(({ label, items }) => (
+    <section>
+      <DayDivider day={label} />
+      <ul>
+        {items.map((item) => (
+          <Item item={item} timeFormatter={timeFormatter} />
+        ))}
+      </ul>
+    </section>
+  ))}
 </main>
 
 <style>
